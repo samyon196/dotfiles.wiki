@@ -2,7 +2,7 @@
 * tmux
 
 // Replace functionality
-* tldr for manpages
+* tldr for manpages [[RUST CLIENT! IS FAST]
 * zsh for shell
 * z to jump all over
 
